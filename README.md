@@ -135,6 +135,10 @@ scripts/               Runtime portátil, empacotamento e verificação
 build_mac_app.sh        Compilação do .app
 ```
 
+## Licença
+
+O código-fonte original do YTDLP Studio é disponibilizado sob a licença MIT; consulte o arquivo [LICENSE](LICENSE). Essa licença cobre o código e a documentação próprios do projeto. Os componentes de terceiros incluídos nas versões distribuídas continuam sujeitos às licenças e aos avisos próprios descritos em [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 ## Terceiros e créditos
 
 O app usa [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org), [Deno](https://deno.com), LAME e bibliotecas Xiph. Consulte [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) para versões, licenças, fontes correspondentes e instruções para substituir os componentes. O arquivo de fontes correspondente é publicado ao lado do instalador na mesma release.
